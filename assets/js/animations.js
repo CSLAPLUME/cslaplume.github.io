@@ -100,11 +100,21 @@
       document.querySelectorAll('.hero-badge b').forEach(b => setTimeout(() => countUp(b), 1300));
     }
     requestAnimationFrame(observeAll);
+    setTimeout(revealVisible, 900);
   }
+  /* Filet de sécurité : tout élément animé déjà à l'écran apparaît, même si l'observateur a raté le changement de page */
+  function revealVisible() {
+    document.querySelectorAll('[data-anim]:not(.in)').forEach(el => {
+      const box = (/mask|wipe/.test(el.dataset.anim) ? el.parentElement : el).getBoundingClientRect();
+      if (box.height && box.bottom > 0 && box.top < innerHeight) reveal(el);
+    });
+  }
+  addEventListener('scroll', () => { clearTimeout(revealVisible.t); revealVisible.t = setTimeout(revealVisible, 400); }, { passive: true });
+  setTimeout(revealVisible, 1500);
   let lastPage = document.body.dataset.page;
   addEventListener('hashchange', () => setTimeout(() => {
     const page = document.body.dataset.page;
-    if (page !== lastPage) replay(); else observeAll();
+    if (page !== lastPage) replay(); else { observeAll(); setTimeout(revealVisible, 900); }
     lastPage = page;
   }, 30));
 

@@ -1599,3 +1599,17 @@ body.ev-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.js .hero-photo{opacity:.5;transform:none;transition:none}}
 .hero-photo{opacity:.5}
 #pourquoi .why-card .why-body h3,#pourquoi .why-card .why-body p,#pourquoi .why-card .why-body{color:#000!important}
+
+/* ================= Ajustements tablette & téléphone ================= */
+/* Tablette : l'encadré « 15+ ans » passe sous les boutons au lieu de les recouvrir */
+@media (max-width:900px){
+  .hero-frame{flex-direction:column;align-items:stretch;justify-content:flex-end}
+  .hero-badge{position:relative;right:auto;bottom:auto;align-self:flex-start;margin:0 clamp(24px,6vw,84px) 28px}
+  /* Bouton « retour en haut » au-dessus de la barre Appeler / WhatsApp / Inscription */
+  .to-top{right:14px;bottom:calc(84px + env(safe-area-inset-bottom));width:44px;height:44px;font-size:18px}
+  .cookie-banner{bottom:calc(80px + env(safe-area-inset-bottom))!important}
+}
+/* Tablette : photo d'accueil moins haute */
+@media (min-width:601px) and (max-width:900px){
+  .welcome-photo{aspect-ratio:16/10}
+}
