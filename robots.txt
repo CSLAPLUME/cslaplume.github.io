@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cslaplume.github.io/sitemap.xml

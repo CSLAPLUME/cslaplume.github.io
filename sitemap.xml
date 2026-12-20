@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://cslaplume.github.io/</loc>
+    <lastmod>2026-12-20T01:40:05+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/complexe-4k.jpg</image:loc><image:title>CS LA PLUME</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/rentree-2026-2027.jpg</image:loc><image:title>Bonne rentrée à toute la communauté scolaire</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/batiment.jpg</image:loc><image:title>Notre bâtiment R+2 à Tchinvié</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/classe-eleves.jpg</image:loc><image:title>Les élèves au travail</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/classe-maternelle.jpg</image:loc><image:title>Une salle de maternelle</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/salle-informatique.jpg</image:loc><image:title>La salle informatique</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/aire-de-jeux.jpg</image:loc><image:title>L’aire de jeux</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/aire-de-jeux-vue-haut.jpg</image:loc><image:title>La cour vue d’en haut</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/cour-decembre-2021.jpg</image:loc><image:title>Rassemblement dans la cour</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/reunion-mai-2022.jpg</image:loc><image:title>Rencontre à l’école</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/reunion-juin-2022.jpg</image:loc><image:title>Rencontre de fin d’année</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/rentree-2025-2026.jpg</image:loc><image:title>Bonne rentrée 2025–2026</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/programme-maternelle.jpg</image:loc><image:title>Maternelle</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/programme-primaire.jpg</image:loc><image:title>Primaire</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/anglais-illustration.jpg</image:loc><image:title>Anglais</image:title></image:image>
+    <image:image><image:loc>https://cslaplume.github.io/assets/images/photos/programme-informatique.jpg</image:loc><image:title>Informatique</image:title></image:image>
+  </url>
+</urlset>
